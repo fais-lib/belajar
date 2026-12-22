@@ -1,5 +1,6 @@
 <?php
 
+echo "\n";
 echo "=== APLIKASI KASIR SEDERHANA ===\n";
 
 echo "Masukkan nama barang: ";
