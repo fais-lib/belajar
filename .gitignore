@@ -27,3 +27,5 @@ c/unsave/
 *.env
 *.sqlite
 *.db
+
+~$
